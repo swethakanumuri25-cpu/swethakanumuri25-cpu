@@ -38,11 +38,14 @@
 
 ---
 
-### 🔹 AI Document Question Answering System
-- Designed a document-based Q&A system using retrieval techniques  
-- Implemented semantic search for accurate information extraction  
-- Built pipeline to process and query structured/unstructured data  
-- Improved response relevance using NLP techniques  
+### 🔹 AI Assistant for EHR Summarization (Group Project)
+- Collaborated in a team to build an AI-powered clinical documentation assistant for summarizing Electronic Health Records (EHR)  
+- Extracted key medical insights such as diagnoses, medications, allergies, and lab results  
+- Implemented dual summarization modes for clinicians (technical) and patients (simplified explanations)  
+- Contributed to building an interactive frontend using Streamlit and backend integration  
+- Worked with FastAPI to connect with LLM models for real-time summarization  
+- Utilized synthetic healthcare data (Synthea) for secure and realistic data processing  
+- Integrated LLMs such as GPT-4o-mini and Llama-3.1 for generating structured summaries  
 
 ---
 
